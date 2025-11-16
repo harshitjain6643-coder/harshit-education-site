@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Teaching | Harshit</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f6f7fb;
+      color: #333;
+    }
+    header {
+      padding: 16px 24px;
+      background: #2b4eff;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    nav a {
+      color: white;
+      margin-left: 16px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+    }.hero {
+  padding: 60px 24px;
+  text-align: center;
+  background: white;
+}
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+.hero p {
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+.hero button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  background: #2b4eff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.courses {
+  padding: 40px 24px;
+  text-align: center;
+}
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.course-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.course-card h3 {
+  margin-top: 0;
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  padding: 20px;
+  background: #2b4eff;
+  color: white;
+}
+
+/* MOBILE RESPONSIVE FIXES */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  nav {
+    margin-top: 10px;
+  }
+  nav a {
+    margin: 0 10px;
+    font-size: 15px;
+  }
+
+  .hero h2 {
+    font-size: 26px;
+  }
+  .hero p {
+    font-size: 15px;
+  }
+  .hero button {
+    width: 100%;
+    max-width: 240px;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>Harshit Coaching</h1>
+    <nav>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>  <section class="hero">
+    <h2>Learn Accountancy, Business & Finance</h2>
+    <p>Expert coaching for Class 12, CA Foundation & CA Intermediate students.</p>
+    <button>Join Now</button>
+  </section>  <section class="courses" id="courses">
+    <h2>Our Courses</h2>
+    <div class="course-grid">
+      <div class="course-card">
+        <h3>Class 12 Accountancy</h3>
+        <p>Complete syllabus coverage with doubt support.</p>
+      </div>
+      <div class="course-card">
+        <h3>CA Foundation</h3>
+        <p>Concept clarity, revision sessions & mock tests.</p>
+      </div>
+      <div class="course-card">
+        <h3>CA Intermediate</h3>
+        <p>Focused guidance & exam-oriented preparation.</p>
+      </div>
+    </div>
+  </section>  <!-- Doubt Submission Section -->  <section style="padding:40px 24px; text-align:center; background:#ffffff; margin:40px 0;">
+    <h2>Ask Your Doubt</h2>
+    <p style="font-size:18px; font-weight:bold; color:#2b4eff; margin-bottom:10px;">Fees: ₹450 per hour</p>
+    <p style="max-width:500px; margin:10px auto 20px; font-size:16px;">Have a question? Submit your doubt below and I’ll get back to you.</p><form action="#" method="POST" style="max-width:500px; margin:auto; text-align:left;">
+  <label>Name</label>
+  <input type="text" placeholder="Enter your name" required style="width:100%; padding:12px; margin:8px 0 16px; border-radius:8px; border:1px solid #ccc;">
+
+  <label>Email</label>
+  <input type="email" placeholder="Enter your email" required style="width:100%; padding:12px; margin:8px 0 16px; border-radius:8px; border:1px solid #ccc;">
+
+  <label>Your Doubt</label>
+  <textarea placeholder="Type your doubt here..." required style="width:100%; height:120px; padding:12px; margin:8px 0 16px; border-radius:8px; border:1px solid #ccc;"></textarea>
+
+  <button type="submit" style="background:#2b4eff; color:white; padding:14px 24px; font-size:16px; border:none; border-radius:8px; cursor:pointer; width:100%;">Submit Doubt</button>
+</form>
+
+<!-- Payment Button -->
+<div style="text-align:center; margin-top:20px;">
+  <a href="upi://pay?pa=YOURUPIID@bank&pn=Harshit%20Chhajer&am=450&cu=INR" 
+     style="background:#28a745; color:white; padding:14px 24px; border-radius:8px; text-decoration:none; font-size:18px; display:inline-block; margin-top:10px;">
+    💳 Pay ₹450 Now
+  </a>
+  <p style="font-size:14px; color:#666; margin-top:8px;">(harichhajer007@okhdfcbank)</p>
+</div>
+
+  </section>  <!-- WhatsApp Enquiry Button -->  <div style="text-align:center; margin:30px 0;">
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank" style="
+      background:#25D366;
+      color:white;
+      padding:14px 28px;
+      border-radius:50px;
+      text-decoration:none;
+      font-size:18px;
+      font-weight:bold;
+      display:inline-block;">
+      💬 Enquire on WhatsApp
+    </a>
+  </div>  <footer id="contact">
+    <p>Contact: harshitjain6643@gmail.com | +91 XXXXX XXXXX</p>
+  </footer></body>
+</html>
